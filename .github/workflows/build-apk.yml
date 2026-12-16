@@ -24,8 +24,17 @@ jobs:
         with:
           gradle-version: "8.7"
 
-      - name: Build Debug APK
-        run: gradle assembleDebug
+      - name: Build Debug APK (with retry on 429)
+        run: |
+          for attempt in 1 2 3; do
+            echo "Build attempt $attempt..."
+            if gradle assembleDebug --no-daemon; then
+              exit 0
+            fi
+            echo "Attempt $attempt failed, sleeping 15s..."
+            sleep 15
+          done
+          exit 1
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
