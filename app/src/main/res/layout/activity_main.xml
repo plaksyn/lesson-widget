@@ -1,1 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0B0C"
+    android:orientation="vertical"
+    android:padding="20dp">
 
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Розклад для віджета"
+        android:textColor="#F4F4F6"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Один предмет на рядок"
+        android:textColor="#9A9AA3"
+        android:textSize="13sp" />
+
+    <Spinner
+        android:id="@+id/sp_day"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:background="#151518"
+        android:paddingHorizontal="12dp" />
+
+    <EditText
+        android:id="@+id/et_lessons"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="14dp"
+        android:layout_weight="1"
+        android:background="#151518"
+        android:gravity="top|start"
+        android:hint="1. Англійська мова\n2. Геометрія..."
+        android:inputType="textMultiLine"
+        android:padding="14dp"
+        android:textColor="#F4F4F6"
+        android:textColorHint="#666670"
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/btn_save"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#F4F4F6"
+        android:text="Зберегти й оновити віджет"
+        android:textColor="#0B0B0C"
+        android:textStyle="bold" />
+</LinearLayout>
