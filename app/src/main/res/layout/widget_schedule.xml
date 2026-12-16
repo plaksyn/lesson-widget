@@ -3,143 +3,122 @@
     android:id="@+id/widget_root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/bg_widget_dark"
+    android:background="@drawable/widget_bg_dark"
     android:baselineAligned="false"
     android:orientation="horizontal"
-    android:padding="14dp">
+    android:padding="16dp">
 
+    <!-- Ліва колонка: статус та наступний урок -->
     <LinearLayout
         android:layout_width="0dp"
         android:layout_height="match_parent"
-        android:layout_weight="1.08"
+        android:layout_weight="1.15"
         android:gravity="center_vertical"
         android:orientation="vertical"
-        android:paddingEnd="10dp">
+        android:paddingEnd="12dp">
+
+        <TextView
+            android:id="@+id/widget_status_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:letterSpacing="0.08"
+            android:maxLines="1"
+            android:text="УРОКИ ЗАКІНЧИЛИСЬ"
+            android:textColor="#B0B8C4"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/widget_current_lesson"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:text="|| Уроків немає"
+            android:textColor="#FFFFFF"
+            android:textSize="19sp"
+            android:textStyle="bold" />
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical">
-
-            <TextView
-                android:id="@+id/tv_status_kicker"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:ellipsize="end"
-                android:maxLines="1"
-                android:text="УРОКИ ЗАКІНЧИЛИСЬ"
-                android:textAllCaps="true"
-                android:textColor="#9A9AA3"
-                android:textSize="10sp"
-                android:textStyle="bold" />
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="4dp"
-                android:gravity="center_vertical"
-                android:orientation="horizontal">
-
-                <TextView
-                    android:id="@+id/tv_status_icon"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginEnd="6dp"
-                    android:text="||"
-                    android:textColor="#FFFFFF"
-                    android:textSize="18sp"
-                    android:textStyle="bold" />
-
-                <TextView
-                    android:id="@+id/tv_status_title"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:ellipsize="end"
-                    android:maxLines="1"
-                    android:text="Уроків немає"
-                    android:textColor="#F4F4F6"
-                    android:textSize="18sp"
-                    android:textStyle="bold" />
-            </LinearLayout>
-        </LinearLayout>
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="14dp"
+            android:layout_marginTop="10dp"
             android:gravity="center_vertical"
             android:orientation="horizontal">
 
             <TextView
-                android:id="@+id/tv_check_circle"
-                android:layout_width="34dp"
-                android:layout_height="34dp"
-                android:layout_marginEnd="10dp"
-                android:background="@drawable/bg_check_circle"
+                android:id="@+id/widget_check_icon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
                 android:gravity="center"
                 android:text="✓"
                 android:textColor="#FFFFFF"
-                android:textSize="16sp"
+                android:textSize="14sp"
                 android:textStyle="bold" />
 
             <LinearLayout
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
                 android:layout_weight="1"
                 android:orientation="vertical">
 
                 <TextView
-                    android:id="@+id/tv_next_meta"
+                    android:id="@+id/widget_next_label"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:text="Завтра о 8:30:"
-                    android:textColor="#9A9AA3"
-                    android:textSize="11sp" />
+                    android:text="Завтра о 08:30:"
+                    android:textColor="#D0D7E2"
+                    android:textSize="12sp" />
 
                 <TextView
-                    android:id="@+id/tv_next_subject"
+                    android:id="@+id/widget_next_lesson"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:ellipsize="end"
                     android:maxLines="1"
                     android:text="Англійська мова"
-                    android:textColor="#F4F4F6"
+                    android:textColor="#FFFFFF"
                     android:textSize="14sp"
                     android:textStyle="bold" />
             </LinearLayout>
         </LinearLayout>
     </LinearLayout>
 
+    <!-- Права колонка: день тижня та список уроків -->
     <LinearLayout
         android:layout_width="0dp"
         android:layout_height="match_parent"
-        android:layout_weight="0.92"
+        android:layout_weight="1"
+        android:gravity="top|start"
         android:orientation="vertical"
-        android:paddingStart="6dp">
+        android:paddingStart="8dp">
 
         <TextView
-            android:id="@+id/tv_day_badge"
+            android:id="@+id/widget_day_badge"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="ЧТ"
-            android:textAllCaps="true"
-            android:textColor="#F4F4F6"
-            android:textSize="11sp"
+            android:letterSpacing="0.06"
+            android:maxLines="1"
+            android:text="СР"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
             android:textStyle="bold" />
 
         <TextView
-            android:id="@+id/tv_lessons_list"
+            android:id="@+id/widget_lessons_list"
             android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_marginTop="2dp"
-            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
             android:ellipsize="end"
-            android:lineSpacingExtra="1dp"
+            android:lineSpacingExtra="2dp"
             android:maxLines="8"
-            android:text="1. Англійська мова\n2. Геометрія\n3. Фізкультура\n4. Українська мова\n5. Українська література\n6. Історія України\n7. Хімія"
-            android:textColor="#E4E4E8"
-            android:textSize="11.5sp" />
+            android:text="1. Алгебра\n2. Географія"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp" />
     </LinearLayout>
+
 </LinearLayout>
