@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Віджет уроків</string>
+    <string name="widget_name">Розклад уроків 4×2</string>
+    <string name="widget_description">Горизонтальний темний віджет розкладу уроків і наступного старту.</string>
+</resources>
