@@ -253,7 +253,7 @@ class ScheduleWidgetProvider : AppWidgetProvider() {
             views.setTextColor(R.id.widget_check_icon, primaryColor)
             views.setTextColor(R.id.widget_next_label, secondaryColor)
             views.setTextColor(R.id.widget_next_lesson, primaryColor)
-            views.setTextColor(R.id.widget_day_badge, primaryColor)
+            views.setTextColor(R.id.widget_day_badge, secondaryColor)
             views.setTextColor(R.id.widget_lessons_list, primaryColor)
 
             val intent = Intent(context, MainActivity::class.java)
