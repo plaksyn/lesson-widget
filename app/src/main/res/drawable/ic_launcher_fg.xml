@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Рамка картки розкладу -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2A2F3A"
+        android:strokeWidth="2.5"
+        android:pathData="M28,28 L80,28 A4,4 0 0,1 84,32 L84,76 A4,4 0 0,1 80,80 L28,80 A4,4 0 0,1 24,76 L24,32 A4,4 0 0,1 28,28 Z" />
+
+    <!-- Галочка біля першого рядка -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M33,44 L36.5,47.5 L42.5,40.5" />
+
+    <!-- Перший рядок розкладу -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,41.5 L73,41.5 A2.5,2.5 0 0,1 73,46.5 L48,46.5 A2.5,2.5 0 0,1 48,41.5 Z" />
+
+    <!-- Другий рядок розкладу -->
+    <path
+        android:fillColor="#8E96A4"
+        android:pathData="M48,53.5 L70,53.5 A2.5,2.5 0 0,1 70,58.5 L48,58.5 A2.5,2.5 0 0,1 48,53.5 Z" />
+
+    <!-- Третій рядок розкладу -->
+    <path
+        android:fillColor="#5B6270"
+        android:pathData="M48,65.5 L65,65.5 A2.5,2.5 0 0,1 65,70.5 L48,70.5 A2.5,2.5 0 0,1 48,65.5 Z" />
+</vector>
